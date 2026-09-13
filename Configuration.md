@@ -83,3 +83,30 @@ premium:
   auto-login-enabled: true
   strict-texture-signature-check: true
 ```
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Installation">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Instalación & Setup</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Cryptography-Argon2id">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Criptografía Argon2id</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>

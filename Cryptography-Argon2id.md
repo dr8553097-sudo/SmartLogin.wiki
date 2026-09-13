@@ -36,3 +36,30 @@ SmartLogin incluye un benchmark interno que evalúa la velocidad de ejecución d
 - **PBKDF2-SHA512 (65.536 iteraciones):** ~4.2 ms.
 - **BCrypt (Cost 12):** ~12.1 ms.
 - **SHA-256 (Salted):** ~0.05 ms.
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Configuration">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Configuración (YAML)</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Two-Factor-Authentication">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Suite 2FA & Mapas QR</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>

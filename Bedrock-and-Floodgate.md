@@ -19,3 +19,30 @@ Si el servidor cuenta con **Floodgate**:
 ### 3. Blindaje Anti-Suplantación (Anti-Spoofing)
 - Un jugador No-Premium en cliente Java no puede entrar con un nombre como `.Notch` o `*Notch` para saltarse el login.
 - SmartLogin valida mediante reflection en la API de Floodgate que la conexión provenga genuinamente del puente Bedrock.
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Two-Factor-Authentication">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Suite 2FA & Mapas QR</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Streamer-Mode">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Modo Streamer</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>

@@ -18,3 +18,30 @@ Los streamers y creadores de contenido sufren constantemente filtraciones accide
 ## 🎮 Comandos del Modo Streamer
 - `/streamer` — Activa o desactiva el Modo Streamer individual.
 - `/streamer status` — Muestra el estado actual de protección.
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Bedrock-and-Floodgate">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Bedrock & PinPad</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Migration-Guide">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Migración Universal</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>

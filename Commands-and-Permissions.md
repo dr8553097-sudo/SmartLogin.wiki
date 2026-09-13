@@ -43,3 +43,30 @@ Lista completa de comandos disponibles para jugadores y administradores.
 | `/smartlogin backup` | Genera una copia de seguridad SQLite en segundos. |
 | `/smartlogin reload` | Recarga en caliente todas las configuraciones e idiomas. |
 | `/smartlogin resetsetup` | Reinicia el Setup Wizard inicial y desconecta a los jugadores. |
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Migration-Guide">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Migración Universal</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Home">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Inicio & Manifiesto</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>

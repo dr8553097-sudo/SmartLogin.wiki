@@ -62,3 +62,30 @@ Cuando el primer jugador con rango **Operador (OP)** o permiso `smartlogin.admin
 
 > 💡 **Nota:** Si deseas volver a ejecutar el asistente en cualquier momento, usa el comando:  
 > `/smartlogin setup` o reinicia el estado con `/smartlogin resetsetup`.
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Home">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Inicio & Manifiesto</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Configuration">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Configuración (YAML)</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>

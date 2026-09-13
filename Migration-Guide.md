@@ -34,3 +34,30 @@ SmartLogin cuenta con un motor de migración masiva por lotes (**Batch Transacti
 /smartlogin migrate xauth
 /smartlogin migrate loginsecurity
 ```
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Streamer-Mode">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Modo Streamer</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Commands-and-Permissions">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Comandos & Permisos</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>

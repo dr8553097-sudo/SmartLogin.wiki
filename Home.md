@@ -1,4 +1,4 @@
-﻿# <div align="center">🛡️ SmartLogin v1.0.0-BETA</div>
+# <div align="center">🛡️ SmartLogin v1.0.0-BETA</div>
 
 <div align="center">
   <img src="assets/logo.png" alt="SmartLogin Logo" width="180"/>
@@ -119,6 +119,26 @@ Cambia a SmartLogin desde **AuthMe, nLogin, FastLogin, CrazyLogin, xAuth o Login
 ---
 
 <div align="center">
-  <sub>Construido con pasión para la comunidad de Minecraft. Licenciado bajo MIT / GPLv3.</sub>
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Commands-and-Permissions">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Comandos & Permisos</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Installation">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Instalación & Setup</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
-

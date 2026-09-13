@@ -40,3 +40,30 @@ Permite la verificación tradicional y recuperación de cuentas:
 1. El jugador vincula su correo con `/email add usuario@dominio.com`.
 2. Recibe un código de 6 dígitos en su bandeja de entrada.
 3. Confirma con `/email verify <code>`.
+
+---
+
+<div align="center">
+  <table width="100%" style="border: none; background: transparent;">
+    <tr>
+      <td align="left" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Cryptography-Argon2id">
+          <strong>◀ Anterior</strong><br/>
+          <sub>Criptografía Argon2id</sub>
+        </a>
+      </td>
+      <td align="center" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
+          <strong>🏠 Índice</strong><br/>
+          <sub>Wiki Principal</sub>
+        </a>
+      </td>
+      <td align="right" style="border: none;">
+        <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Bedrock-and-Floodgate">
+          <strong>Siguiente ▶</strong><br/>
+          <sub>Bedrock & PinPad</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
