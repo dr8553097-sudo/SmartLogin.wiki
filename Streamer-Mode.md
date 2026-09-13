@@ -1,23 +1,24 @@
-# 🎥 Modo Streamer & Creadores de Contenido (`/streamer`)
+# 🎥 Streamer Mode & Content Creator Shield (`/streamer`)
 
-Los streamers y creadores de contenido sufren constantemente filtraciones accidentales de contraseñas cuando escriben rápido en el chat sin la barra (`login miclave123` en lugar de `/login miclave123`).
-
----
-
-## 🛡️ ¿Cómo Protege SmartLogin a los Streamers?
-
-1. **Intercepción Proactiva en Chat:**  
-   Si un jugador escribe por error su contraseña en el chat global, SmartLogin cancela el evento de chat antes de que llegue a otros jugadores o a los logs públicos, borra el mensaje y le envía un aviso privado con sonido de alerta.
-2. **Ofuscación de Datos en GUIs:**  
-   En todos los menús de seguridad (`/security`), las IPs reales se muestran como `***.***.***.***` y los correos como `u***@gmail.com`.
-3. **Advertencia de Mapa QR:**  
-   Al ejecutar `/2fa setup`, el plugin envía una advertencia en pantalla antes de mostrar el mapa con el código QR para que el streamer pueda ocultar su pantalla en OBS.
+Content creators and streamers frequently suffer accidental password leaks when typing quickly in chat without the leading slash (`login mypassword123` instead of `/login mypassword123`).
 
 ---
 
-## 🎮 Comandos del Modo Streamer
-- `/streamer` — Activa o desactiva el Modo Streamer individual.
-- `/streamer status` — Muestra el estado actual de protección.
+## 🛡️ How Streamer Mode Protects Creators
+
+1. **Intelligent Chat Interceptor:**  
+   If a creator accidentally sends their password to global chat, SmartLogin cancels the chat event before it reaches other players or public server logs, deletes the message, and sends a private warning sound and alert.
+2. **GUI Data Masking:**  
+   In all security GUIs (`/security`), real IP addresses are obfuscated as `***.***.***.***` and emails as `u***@domain.com`.
+3. **QR Code Setup Warning:**  
+   When running `/2fa setup`, SmartLogin sends an on-screen warning before placing the QR map in hand, allowing the streamer to hide their screen on OBS.
+
+---
+
+## 🎮 Streamer Commands
+- `/streamer` — Toggle personal Streamer Mode on/off.
+- `/streamer status` — Check current privacy shield status.
+
 
 ---
 
@@ -26,20 +27,20 @@ Los streamers y creadores de contenido sufren constantemente filtraciones accide
     <tr>
       <td align="left" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Bedrock-and-Floodgate">
-          <strong>◀ Anterior</strong><br/>
+          <strong>◀ Previous Page</strong><br/>
           <sub>Bedrock & PinPad</sub>
         </a>
       </td>
       <td align="center" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
-          <strong>🏠 Índice</strong><br/>
-          <sub>Wiki Principal</sub>
+          <strong>🏠 Wiki Index</strong><br/>
+          <sub>Main Documentation</sub>
         </a>
       </td>
       <td align="right" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Migration-Guide">
-          <strong>Siguiente ▶</strong><br/>
-          <sub>Migración Universal</sub>
+          <strong>Next Page ▶</strong><br/>
+          <sub>Universal Migration</sub>
         </a>
       </td>
     </tr>

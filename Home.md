@@ -1,9 +1,9 @@
 # <div align="center">🛡️ SmartLogin v1.0.0-BETA</div>
 
 <div align="center">
-  <img src="assets/logo.png" alt="SmartLogin Logo" width="180"/>
+  <img src="https://raw.githubusercontent.com/dr8553097-sudo/SmartLogin/main/assets/logo.png" alt="SmartLogin Logo" width="180"/>
   <br/>
-  <strong>La Suite de Identidad, Autenticación y Seguridad que Minecraft Moderno se Merecía.</strong>
+  <strong>The Next-Gen Authentication, Identity & Cybersecurity Suite Minecraft Deserved.</strong>
   <br/><br/>
   
   [![Release](https://img.shields.io/badge/Release-v1.0.0--BETA-9333EA?style=for-the-badge&logo=github)](https://github.com/dr8553097-sudo/SmartLogin/releases)
@@ -16,105 +16,78 @@
 ---
 
 > [!NOTE]
-> ⚠️ **Estado del Proyecto: FASE BETA PÚBLICA**  
-> SmartLogin es un proyecto activo y de vanguardia. Al ser un sistema extenso con múltiples módulos avanzados, te invitamos a reportar cualquier comportamiento inusual o sugerencia en nuestro [Sistema de Tickets de GitHub](https://github.com/dr8553097-sudo/SmartLogin/issues) o en nuestro servidor de [Discord](https://discord.gg/smartlogin).
+> ⚠️ **Project Status: PUBLIC BETA**  
+> SmartLogin is an active, cutting-edge project. As an extensive security suite with multiple advanced modules, we invite you to report any feedback, bugs, or feature ideas on our [GitHub Issue Tracker](https://github.com/dr8553097-sudo/SmartLogin/issues) or directly in our [Discord Server](https://discord.gg/smartlogin).
 
 ---
 
-## 🎙️ Manifiesto: "Minecraft evolucionó, la seguridad también debía hacerlo"
+## 🎙️ Manifesto: "Minecraft evolved, server security had to evolve too"
 
-Durante casi una década, los servidores han dependido de plugins de autenticación creados en 2014–2016, llenos de parches, algoritmos obsoletos y menús de texto plano en el chat.
+For nearly a decade, Minecraft server administrators have relied on legacy authentication plugins created in 2014–2016, filled with patches, outdated hashing algorithms, and plain text chat menus.
 
-**SmartLogin nace para cerrar esa brecha.** Demuestra que un plugin de login no tiene por qué ser aburrido ni antiguo; puede ser moderno, visual, cinematográfico y nativo para la era de **Paper 1.21 y Java 21**.
+**SmartLogin was built to close that gap.** It proves that an authentication plugin doesn't have to be clunky or boring; it can be modern, visual, cinematic, and native to the modern **Paper 1.21 & Java 21** ecosystem.
 
-> *"No creamos otro plugin de login; creamos la suite de identidad que Minecraft moderno se merecía desde hace años."*
-
----
-
-## 🌟 Los 4 Pilares de SmartLogin
-
-### 1. 🛡️ Democratizar la Seguridad de Élite
-Tecnologías como el **2FA con códigos QR en mapas**, la criptografía **Argon2id** (estándar militar de la OWASP, resistente a GPUs) o la detección de bots y multicuentas solían ser exclusivas de redes con miles de dólares de presupuesto o plugins cerrados de pago. **SmartLogin es 100% gratuito y de código abierto para toda la comunidad.**
-
-### 2. 👥 Una Experiencia Humana, No Burocrática
-- **Móvil / Bedrock (Geyser/Floodgate):** Teclado numérico táctil interactivo (PinPad GUI) y auto-login criptográfico seguro.
-- **2FA con Google Authenticator / Authy:** Recibe un mapa visual en la mano con el código QR y vincúlalo en 5 segundos.
-- **Recuperación Autónoma:** Si un jugador olvida su contraseña, su bot de Telegram o Discord le ayuda en 10 segundos sin esperar días por un administrador.
-- **Modo Streamer Inteligente:** Intercepta contraseñas enviadas accidentalmente al chat sin barra (`/login`), oculta IPs y correos en menús.
-
-### 3. ⚡ Rendimiento Asíncrono & Cero Humo (0.00% TPS Impact)
-Todas las operaciones criptográficas, consultas de base de datos y validaciones de red se ejecutan en hilos secundarios asíncronos (`ForkJoinPool` / `CompletableFuture`). Con el comando `/smartlogin diag`, puedes auditar en tiempo real el impacto exacto y la salud de tu servidor.
-
-### 4. 🚀 Migración Universal sin Dolor
-Cambia a SmartLogin desde **AuthMe, nLogin, FastLogin, CrazyLogin, xAuth o LoginSecurity** en 1 solo comando (`/smartlogin migrate all`) importando más de 50.000 cuentas en 1 segundo gracias a nuestras **Batch Transactions**. Además, las contraseñas antiguas se actualizan automáticamente a **Argon2id** en el primer inicio de sesión del jugador.
+> *"We didn't just build another login plugin; we engineered the identity suite modern Minecraft deserved."*
 
 ---
 
-## ⚙️ Características Principales
+## 🌟 The 4 Core Pillars of SmartLogin
 
-- 🔐 **Criptografía Multi-Algoritmo:** Argon2id (por defecto), PBKDF2-SHA512, BCrypt (cost=12) y SHA-256.
-- 📱 **Suite 2FA Completa:**
-  - Códigos QR renderizados en mapas de Minecraft.
-  - Aprobación 2FA con 1 click mediante Bot de Discord (DM).
-  - Códigos OTP instantáneos vía Bot de Telegram.
-  - Códigos de verificación vía Correo Electrónico (SMTP).
-- 🎮 **Soporte Nativo Bedrock (Geyser/Floodgate):** Detección criptográfica anti-suplantación y formularios Bedrock Forms.
-- 👑 **Auto-Login Java Premium:** Detección de firmas criptográficas de texturas Mojang y compatibilidad con FastLogin.
-- 🎨 **Inmersión Visual:** BossBar animada con cuenta regresiva, ActionBars, sonidos hápticos y títulos de bienvenida.
-- 🔨 **Anvil GUI:** Posibilidad de registrarse e iniciar sesión mediante yunques interactivos.
-- 🌍 **Geo-IP & Impossible Travel:** Detección de cambios de país inesperados y solicitud automática de 2FA.
-- 🌐 **Multi-Idioma Dinámico:** Inglés, Español, Portugués, Francés, Alemán, Ruso y Chino con auto-detección del cliente.
+### 1. 🛡️ Democratize Elite Cybersecurity
+Technologies like **in-game QR code maps for 2FA**, **Argon2id cryptography** (OWASP military-grade standard, GPU/ASIC-resistant), or entropy-based anti-bot detection used to be exclusive to massive networks with huge budgets or closed-source paid plugins. **SmartLogin is 100% free and open-source for every server creator.**
+
+### 2. 👥 A Human Experience, Not a Bureaucracy
+- **Mobile & Bedrock (Geyser/Floodgate):** Interactive tactile PinPad GUI and cryptographically verified zero-command auto-login.
+- **2FA with Google Authenticator / Authy:** Players receive a physical in-game map holding a dynamic QR code and link it in 5 seconds with their smartphone.
+- **Autonomous Account Recovery:** If a player forgets their password, their Discord or Telegram bot helps them recover access in 10 seconds without waiting days for staff.
+- **Intelligent Streamer Mode:** Real-time chat interceptor prevents accidental password leaks without slashes (`/login`), and masks real IPs/emails in GUIs.
+
+### 3. ⚡ 100% Asynchronous & Zero TPS Impact (0.00% Lag)
+All cryptographic hashing, database queries, and network verifications run off the main thread using `ForkJoinPool` and `CompletableFuture`. Using `/smartlogin diag`, you can audit real-time engine latency and server health with live data.
+
+### 4. 🚀 Universal 1-Second Migration
+Switch to SmartLogin from **AuthMe, nLogin, FastLogin, CrazyLogin, xAuth, or LoginSecurity** with a single command (`/smartlogin migrate all`), importing 50,000+ accounts in ~1 second via high-speed **Batch Transactions**. Old passwords automatically upgrade to **Argon2id** on the player's next login.
 
 ---
 
-## 📜 Comandos & Permisos
+## 📜 Official Command Reference
 
-### Comandos de Jugador
-| Comando | Descripción | Permiso |
+### Player Commands (Default Access)
+| Command | Alias | Description |
 | :--- | :--- | :--- |
-| `/login <clave>` | Iniciar sesión en el servidor | *Todos* |
-| `/register <clave> <repetir>` | Registrar nueva cuenta | *Todos* |
-| `/changepassword <antigua> <nueva>` | Cambiar contraseña actual | *Todos* |
-| `/security` | Abrir el Centro de Seguridad y 2FA | *Todos* |
-| `/streamer` | Activar/desactivar Modo Streamer | *Todos* |
-| `/2fa <setup|verify|disable>` | Gestionar Google Authenticator | *Todos* |
-| `/link` | Vincular cuenta con Discord | *Todos* |
-| `/tlink` | Vincular cuenta con Telegram | *Todos* |
-| `/email <add|verify|code>` | Vincular y verificar correo | *Todos* |
-| `/recover <email|telegram>` | Recuperar acceso a la cuenta | *Todos* |
+| `/login <password>` | `/l` | Log into the server. |
+| `/register <pass> <confirm>` | `/reg` | Register a new account. |
+| `/changepassword <old> <new>` | `/changepass`, `/cp` | Change current account password. |
+| `/security` | `/seguridad` | Open the interactive Security & 2FA Center GUI. |
+| `/streamer` | — | Toggle Streamer Privacy Shield mode. |
+| `/2fa setup` | — | Generate in-game QR code map for Google Authenticator. |
+| `/2fa verify <code>` | — | Verify and activate 2FA OTP code. |
+| `/2fa disable <code>` | — | Disable 2FA protection. |
+| `/link` | `/vincular` | Generate code to link account with Discord Bot. |
+| `/tlink` | — | Generate link to connect with Telegram Bot. |
+| `/email add <email>` | — | Link email address for recovery. |
+| `/email verify <code>` | — | Verify email confirmation code. |
+| `/recover <email|telegram>` | — | Recover lost account password. |
+| `/anvil login` | `/anvil register` | Visual login/register using Anvil GUI. |
+| `/lang <language>` | `/language`, `/idioma` | Switch personal player language. |
 
-### Comandos de Administrador (`smartlogin.admin`)
-| Comando | Descripción |
+### Administrator Commands (`smartlogin.admin`)
+| Command | Description |
 | :--- | :--- |
-| `/smartlogin gui` | Abre el Panel de Control interactivo de Administrador |
-| `/smartlogin diag` | Diagnóstico de integridad de archivos y latencia en vivo |
-| `/smartlogin benchmark` | Prueba de velocidad en tiempo real de los algoritmos de hashing |
-| `/smartlogin migrate <all|authme|nlogin|fastlogin>` | Migración masiva e instantánea de bases de datos |
-| `/smartlogin setpassword <usuario> <clave>` | Cambia forzosamente la clave de un jugador |
-| `/smartlogin reset2fa <usuario>` | Restablece todos los métodos 2FA de un usuario |
-| `/smartlogin unlink <usuario> [discord|email|all]` | Desvincula métodos específicos de seguridad |
-| `/smartlogin unregister <usuario>` | Elimina una cuenta de la base de datos |
-| `/smartlogin backup` | Genera una copia de seguridad SQLite en segundos |
-| `/smartlogin reload` | Recarga en caliente todas las configs e idiomas |
+| `/smartlogin gui` | Open the interactive Administrator Control Panel GUI. |
+| `/smartlogin diag` | Run full diagnostic audit on YAML integrity, TPS & latency. |
+| `/smartlogin benchmark` | Real-time CPU speed benchmark for cryptographic hash engines. |
+| `/smartlogin migrate <all|authme|...>` | Instant universal database migration. |
+| `/smartlogin setpassword <user> <pass>` | Forcibly change any player password. |
+| `/smartlogin reset2fa <user>` | Reset and unlink all 2FA methods for a player. |
+| `/smartlogin unlink <user> [discord|email|all]` | Unlink specific security credentials. |
+| `/smartlogin unregister <user>` | Remove a player account from the database. |
+| `/smartlogin history <user>` | View authentication history and IP audit logs. |
+| `/smartlogin setspawn` | Set the pre-login authentication spawn location. |
+| `/smartlogin backup` | Create an instant SQLite database backup file. |
+| `/smartlogin reload` | Hot-reload all configs, 2FA modules, and language files. |
+| `/smartlogin resetsetup` | Reset the Setup Wizard and prompt OPs on join. |
 
----
-
-## 📦 Instalación Rápida
-
-1. Descarga el archivo **`SmartLogin-1.0.0.jar`** desde [Releases](https://github.com/dr8553097-sudo/SmartLogin/releases) o [Modrinth](https://modrinth.com/plugin/smartlogin).
-2. Coloca el archivo en la carpeta `/plugins/` de tu servidor **Paper / Purpur 1.21.x** (requiere **Java 21**).
-3. Inicia el servidor.
-4. *(Opcional)* Si vienes de otro plugin de login, ejecuta `/smartlogin migrate all` para transferir todas las cuentas al instante.
-5. ¡Disfruta de la seguridad moderna en tu servidor!
-
----
-
-## 💬 Comunidad & Soporte
-
-- 🌐 **Wiki Oficial:** [https://github.com/dr8553097-sudo/SmartLogin/wiki](https://github.com/dr8553097-sudo/SmartLogin/wiki)
-- 💬 **Discord Oficial:** [https://discord.gg/smartlogin](https://discord.gg/smartlogin)
-- 🐛 **Reportar un Error:** [GitHub Issues](https://github.com/dr8553097-sudo/SmartLogin/issues)
-- 👑 **Desarrollador:** **Dafealru** ([@dr8553097-sudo](https://github.com/dr8553097-sudo))
 
 ---
 
@@ -123,20 +96,20 @@ Cambia a SmartLogin desde **AuthMe, nLogin, FastLogin, CrazyLogin, xAuth o Login
     <tr>
       <td align="left" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Commands-and-Permissions">
-          <strong>◀ Anterior</strong><br/>
-          <sub>Comandos & Permisos</sub>
+          <strong>◀ Previous Page</strong><br/>
+          <sub>Commands & Permissions</sub>
         </a>
       </td>
       <td align="center" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
-          <strong>🏠 Índice</strong><br/>
-          <sub>Wiki Principal</sub>
+          <strong>🏠 Wiki Index</strong><br/>
+          <sub>Main Documentation</sub>
         </a>
       </td>
       <td align="right" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Installation">
-          <strong>Siguiente ▶</strong><br/>
-          <sub>Instalación & Setup</sub>
+          <strong>Next Page ▶</strong><br/>
+          <sub>Installation & Setup</sub>
         </a>
       </td>
     </tr>

@@ -1,31 +1,31 @@
-# ⚡ Guía de Migración Universal en 1 Segundo
+# ⚡ Universal 1-Second Database Migration
 
-SmartLogin cuenta con un motor de migración masiva por lotes (**Batch Transactions**) capaz de transferir más de **50.000 cuentas en ~1 segundo** sin causar caídas de TPS ni pérdidas de datos.
+SmartLogin includes a high-performance **Batch Transaction Migration Engine** capable of transferring **50,000+ player accounts in ~1 second** with zero TPS drops and zero data loss.
 
 ---
 
-## 🔄 Plugins Compatibles
+## 🔄 Supported Legacy Authentication Plugins
 
-| Plugin de Origen | Datos Migrados | Soporte de Base de Datos |
+| Source Plugin | Migrated Data | Supported Backends |
 | :--- | :--- | :--- |
-| **AuthMe Reloaded** | Usuarios, Hashes, IPs, Fechas, Emails y Secretos TOTP | SQLite (`authme.db`) y MySQL |
-| **nLogin** | Usuarios, Hashes, IPs, Emails, Discord IDs, Bedrock/Premium | SQLite (`database.db`) y MySQL |
-| **FastLogin** | Sincronización de cuentas Java Premium originales | SQLite (`fastlogin.db`) |
-| **CrazyLogin** | Usuarios y contraseñas legadas | SQLite (`accounts.db`) |
-| **xAuth** | Usuarios y contraseñas | H2 Database y SQLite |
-| **LoginSecurity** | Usuarios, hashes e IPs | SQLite (`LoginSecurity.db`) |
+| **AuthMe Reloaded** | Usernames, Password Hashes, IPs, Timestamps, Emails, TOTP Secrets | SQLite (`authme.db`) & MySQL |
+| **nLogin** | Usernames, Hashes, IPs, Emails, Discord IDs, Bedrock/Premium Status | SQLite (`database.db`) & MySQL |
+| **FastLogin** | Mojang Java Premium status synchronization | SQLite (`fastlogin.db`) |
+| **CrazyLogin** | Usernames & legacy password hashes | SQLite (`accounts.db`) |
+| **xAuth** | Usernames & password hashes | H2 Database & SQLite |
+| **LoginSecurity** | Usernames, hashes & IPs | SQLite (`LoginSecurity.db`) |
 
 ---
 
-## 🚀 Cómo Ejecutar la Migración
+## 🚀 How to Execute Migration
 
-### Opción A: Migración Total Automática (Recomendada)
+### Option A: Complete Automatic Migration (Recommended)
 ```bash
 /smartlogin migrate all
 ```
-*SmartLogin escaneará automáticamente tu carpeta `plugins/`, detectará todos los plugins de login instalados e importará todas las cuentas de forma segura.*
+*SmartLogin scans your `plugins/` folder, detects all installed authentication plugins, and imports all accounts seamlessly.*
 
-### Opción B: Migración Específica
+### Option B: Targeted Migration
 ```bash
 /smartlogin migrate authme
 /smartlogin migrate nlogin
@@ -35,6 +35,7 @@ SmartLogin cuenta con un motor de migración masiva por lotes (**Batch Transacti
 /smartlogin migrate loginsecurity
 ```
 
+
 ---
 
 <div align="center">
@@ -42,20 +43,20 @@ SmartLogin cuenta con un motor de migración masiva por lotes (**Batch Transacti
     <tr>
       <td align="left" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Streamer-Mode">
-          <strong>◀ Anterior</strong><br/>
-          <sub>Modo Streamer</sub>
+          <strong>◀ Previous Page</strong><br/>
+          <sub>Streamer Mode</sub>
         </a>
       </td>
       <td align="center" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
-          <strong>🏠 Índice</strong><br/>
-          <sub>Wiki Principal</sub>
+          <strong>🏠 Wiki Index</strong><br/>
+          <sub>Main Documentation</sub>
         </a>
       </td>
       <td align="right" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Commands-and-Permissions">
-          <strong>Siguiente ▶</strong><br/>
-          <sub>Comandos & Permisos</sub>
+          <strong>Next Page ▶</strong><br/>
+          <sub>Commands & Permissions</sub>
         </a>
       </td>
     </tr>

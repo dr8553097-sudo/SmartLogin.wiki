@@ -1,18 +1,18 @@
 ### 🛡️ SmartLogin Wiki
 
-- [[Home|🏠 Inicio & Manifiesto]]
-- [[Installation|🚀 Instalación & Setup]]
-- [[Configuration|⚙️ Configuración (YAML)]]
-- [[Cryptography-Argon2id|🔐 Criptografía Argon2id]]
-- [[Two-Factor-Authentication|📱 Suite 2FA (QR, Discord, Telegram)]]
+- [[Home|🏠 Home & Manifesto]]
+- [[Installation|🚀 Installation & Setup]]
+- [[Configuration|⚙️ Configuration (YAML)]]
+- [[Cryptography-Argon2id|🔐 Argon2id Cryptography]]
+- [[Two-Factor-Authentication|📱 2FA Suite (QR, Discord, Telegram)]]
 - [[Bedrock-and-Floodgate|📱 Bedrock & PinPad]]
-- [[Streamer-Mode|🎥 Modo Streamer]]
-- [[Migration-Guide|⚡ Migración Universal]]
-- [[Commands-and-Permissions|📜 Comandos & Permisos]]
+- [[Streamer-Mode|🎥 Streamer Mode]]
+- [[Migration-Guide|⚡ Universal Migration]]
+- [[Commands-and-Permissions|📜 Commands & Permissions]]
 
 ---
-### 🌐 Enlaces Externos
-- [📦 Descargar en Modrinth](https://modrinth.com/plugin/smartlogin-suite)
-- [🐙 Repositorio en GitHub](https://github.com/dr8553097-sudo/SmartLogin)
-- [💬 Discord Oficial](https://discord.gg/smartlogin)
-- [🐛 Reportar un Bug](https://github.com/dr8553097-sudo/SmartLogin/issues)
+### 🌐 Community & Links
+- [📦 Modrinth Project Page](https://modrinth.com/plugin/smartlogin-suite)
+- [🐙 GitHub Repository](https://github.com/dr8553097-sudo/SmartLogin)
+- [💬 Official Discord Server](https://discord.gg/smartlogin)
+- [🐛 Report a Bug / Issue](https://github.com/dr8553097-sudo/SmartLogin/issues)

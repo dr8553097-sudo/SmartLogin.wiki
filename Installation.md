@@ -1,67 +1,68 @@
-# 🚀 Guía de Instalación y Primeros Pasos
+# 🚀 Installation & Getting Started
 
-Bienvenido a la guía oficial de instalación de **SmartLogin**. Esta guía te llevará paso a paso desde los requisitos del entorno hasta el asistente de configuración inicial en el juego.
+Welcome to the official **SmartLogin** installation guide. Follow these simple steps to install, configure, and launch the suite on your server.
 
 ---
 
-## 📋 Requisitos del Sistema
+## 📋 System Requirements
 
-| Componente | Requisito Mínimo | Requisito Recomendado |
+| Component | Minimum Requirement | Recommended Specification |
 | :--- | :--- | :--- |
-| **Software del Servidor** | Paper 1.21.x / Purpur 1.21.x | Paper 1.21.4 (Build 92+) |
+| **Server Software** | Paper 1.21.x / Purpur 1.21.x | Paper 1.21.4 (Build 92+) |
 | **Java Runtime** | Java 21 (Temurin / OpenJDK) | Eclipse Temurin JDK 21 |
-| **Memoria RAM Servidor** | 2 GB libres | 4 GB+ para redes con alto tráfico |
-| **Almacenamiento** | SQLite (Nativo, sin dependencias) | SQLite (WAL mode) o MySQL 8.0 / MariaDB |
+| **Server RAM** | 2 GB free memory | 4 GB+ for busy networks |
+| **Database Storage** | SQLite (Embedded, zero dependencies) | SQLite (WAL Mode enabled) or MySQL 8.0 / MariaDB |
 
-### 🧩 Plugins Opcionales Compatibles
-- **GeyserMC & Floodgate:** Habilita el soporte nativo para jugadores de Minecraft Bedrock (móviles, consolas y Windows 10/11) con teclado numérico PinPad y auto-login verificado.
-- **FastLogin:** Sincronización transparente de cuentas Java Premium originales de Mojang.
-- **ProtocolLib / PacketEvents:** Mejoras en paquetes visuales y mapas interactivos.
-- **PlaceholderAPI (PAPI):** Marcadores de posición para el estado de autenticación y 2FA en TAB y scoreboards.
+### 🧩 Optional Integrations
+- **GeyserMC & Floodgate:** Enables native Minecraft Bedrock player support (Mobile, Consoles, Windows 10/11) with tactile PinPad and verified auto-login.
+- **FastLogin:** Seamless auto-login for genuine Java Premium Mojang accounts.
+- **ProtocolLib / PacketEvents:** Enhanced packet handling and dynamic map rendering.
+- **PlaceholderAPI (PAPI):** Auth and 2FA status placeholders for TAB, scoreboards, and chat formats.
 
 ---
 
-## 📥 Proceso de Instalación
+## 📥 Installation Steps
 
-1. **Descargar el Plugin:**  
-   Obtén la versión más reciente `SmartLogin-1.0.0.jar` desde [Modrinth](https://modrinth.com/plugin/smartlogin-suite) o desde [GitHub Releases](https://github.com/dr8553097-sudo/SmartLogin/releases).
-2. **Subir al Servidor:**  
-   Coloca el archivo `SmartLogin-1.0.0.jar` dentro del directorio `/plugins/` de tu servidor.
-3. **Iniciar el Servidor:**  
-   Inicia tu servidor Minecraft. SmartLogin creará automáticamente la estructura de carpetas modulares en `plugins/SmartLogin/`:
+1. **Download the Plugin:**  
+   Get the latest `SmartLogin-1.0.0.jar` from [Modrinth](https://modrinth.com/plugin/smartlogin-suite) or [GitHub Releases](https://github.com/dr8553097-sudo/SmartLogin/releases).
+2. **Upload to Server:**  
+   Place the `SmartLogin-1.0.0.jar` file into your server's `/plugins/` directory.
+3. **Start the Server:**  
+   Start your Minecraft server. SmartLogin will generate its modular configuration structure in `plugins/SmartLogin/`:
    ```text
    plugins/SmartLogin/
-   ├── config.yml          # Configuración general, HUD, streamer y lockdown
-   ├── auth.yml            # Algoritmos de cifrado, Bedrock y Premium
-   ├── database.yml        # Conexión SQLite y MySQL (HikariCP)
+   ├── config.yml          # Core config, HUD, immersion, streamer & lockdown
+   ├── auth.yml            # Hashing algorithms, Bedrock & Premium auto-login
+   ├── database.yml        # SQLite (WAL) & MySQL (HikariCP) storage
    ├── 2fa/
-   │   ├── discord.yml     # Bot de Discord, DMs y webhooks de seguridad
-   │   ├── telegram.yml    # Bot de Telegram y alertas de inicio de sesión
-   │   ├── email.yml       # Servidor SMTP para códigos de recuperación
-   │   └── totp.yml        # Google Authenticator y mapas QR
+   │   ├── discord.yml     # Discord Bot, DMs & security webhooks
+   │   ├── telegram.yml    # Telegram Bot & login OTP notifications
+   │   ├── email.yml       # SMTP Server for verification & recovery
+   │   └── totp.yml        # Google Authenticator & in-game QR maps
    └── lang/
-       ├── es.yml          # Español
-       ├── en.yml          # Inglés
-       ├── pt.yml          # Portugués
-       ├── fr.yml          # Francés
-       ├── de.yml          # Alemán
-       ├── ru.yml          # Ruso
-       └── zh.yml          # Chino
+       ├── en.yml          # English (Default)
+       ├── es.yml          # Spanish
+       ├── pt.yml          # Portuguese
+       ├── fr.yml          # French
+       ├── de.yml          # German
+       ├── ru.yml          # Russian
+       └── zh.yml          # Chinese
    ```
 
 ---
 
-## 🧙 Asistente de Configuración Inicial (Setup Wizard)
+## 🧙 Interactive Setup Wizard
 
-Cuando el primer jugador con rango **Operador (OP)** o permiso `smartlogin.admin` entra al servidor tras una instalación limpia, SmartLogin abrirá automáticamente un **Asistente Gráfico Interactivo (GUI)**:
+When the first player with **Operator (OP)** or `smartlogin.admin` permission joins a fresh installation, SmartLogin opens an **interactive In-Game Setup Wizard GUI**:
 
-1. **Selección de Idioma Principal:** Elige el idioma predeterminado del servidor con un solo clic.
-2. **Elección del Motor de Base de Datos:** Configura SQLite nativo ultrarrápido con modo WAL o MySQL con pool de conexiones HikariCP.
-3. **Ajuste de Políticas de Seguridad:** Configura la longitud mínima de contraseña, bloqueo de multicuentas por IP y modo streamer.
-4. **Finalización:** El asistente guarda las configuraciones y aplica los cambios inmediatamente sin necesidad de reiniciar el servidor.
+1. **Default Language Selection:** Choose the server's primary language with a single click.
+2. **Database Engine Choice:** Select between embedded high-speed SQLite (WAL mode) or external MySQL (HikariCP).
+3. **Security Policy Tuning:** Set minimum password length, IP account limits, and streamer protections.
+4. **Instant Completion:** The wizard saves configurations and applies them immediately with zero reload downtime.
 
-> 💡 **Nota:** Si deseas volver a ejecutar el asistente en cualquier momento, usa el comando:  
-> `/smartlogin setup` o reinicia el estado con `/smartlogin resetsetup`.
+> 💡 **Tip:** You can re-run the wizard at any time using:  
+> `/smartlogin setup` or reset it completely with `/smartlogin resetsetup`.
+
 
 ---
 
@@ -70,20 +71,20 @@ Cuando el primer jugador con rango **Operador (OP)** o permiso `smartlogin.admin
     <tr>
       <td align="left" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Home">
-          <strong>◀ Anterior</strong><br/>
-          <sub>Inicio & Manifiesto</sub>
+          <strong>◀ Previous Page</strong><br/>
+          <sub>Home & Manifesto</sub>
         </a>
       </td>
       <td align="center" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
-          <strong>🏠 Índice</strong><br/>
-          <sub>Wiki Principal</sub>
+          <strong>🏠 Wiki Index</strong><br/>
+          <sub>Main Documentation</sub>
         </a>
       </td>
       <td align="right" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Configuration">
-          <strong>Siguiente ▶</strong><br/>
-          <sub>Configuración (YAML)</sub>
+          <strong>Next Page ▶</strong><br/>
+          <sub>Configuration (YAML)</sub>
         </a>
       </td>
     </tr>

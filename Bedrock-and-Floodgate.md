@@ -1,24 +1,25 @@
-# 📱 Compatibilidad Nativa con Bedrock (GeyserMC & Floodgate)
+# 📱 Native Bedrock Edition Support (Geyser & Floodgate)
 
-SmartLogin fue diseñado desde el primer día pensando en la paridad absoluta entre **Java Edition** y **Bedrock Edition**.
+SmartLogin was architected from day one with full parity between **Java Edition** and **Bedrock Edition**.
 
 ---
 
-## 🎮 Características para Jugadores Bedrock
+## 🎮 Bedrock Player Features
 
-### 1. Teclado Táctil PinPad GUI
-Los jugadores de consolas (PlayStation, Xbox, Nintendo Switch) y móviles (iOS / Android) no tienen que lidiar con el teclado virtual del chat de Minecraft:
-- Al entrar, se abre automáticamente un **formulario nativo (Bedrock Form)** o un menú interactivo de 9 dígitos.
-- El jugador pulsa su PIN o contraseña directamente en pantalla.
+### 1. Tactile PinPad GUI & Forms
+Bedrock players on mobile devices, consoles (PlayStation, Xbox, Switch), and Windows 10/11 do not have to struggle with on-screen virtual chat keyboards:
+- Upon joining, an interactive **Bedrock Form GUI** or custom 9-digit tactile keypad opens automatically.
+- Players tap their PIN or password directly on screen.
 
-### 2. Auto-Login Seguro con Floodgate API
-Si el servidor cuenta con **Floodgate**:
-- SmartLogin verifica criptográficamente el **XUID** de la cuenta de Microsoft/Xbox Live del jugador Bedrock.
-- El jugador entra directamente al mundo sin tener que escribir ninguna contraseña.
+### 2. Cryptographic Auto-Login with Floodgate API
+If your network runs **Floodgate**:
+- SmartLogin validates the genuine **XUID** and UUID of the player's Microsoft / Xbox Live account.
+- The player connects directly into the game without being asked for a password.
 
-### 3. Blindaje Anti-Suplantación (Anti-Spoofing)
-- Un jugador No-Premium en cliente Java no puede entrar con un nombre como `.Notch` o `*Notch` para saltarse el login.
-- SmartLogin valida mediante reflection en la API de Floodgate que la conexión provenga genuinamente del puente Bedrock.
+### 3. Anti-Spoofing Defense
+- Cracked Java players cannot bypass authentication by joining with Bedrock prefixes like `.Notch` or `*Notch`.
+- SmartLogin validates the connection origin through the Floodgate API to ensure genuine Bedrock traffic.
+
 
 ---
 
@@ -27,20 +28,20 @@ Si el servidor cuenta con **Floodgate**:
     <tr>
       <td align="left" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Two-Factor-Authentication">
-          <strong>◀ Anterior</strong><br/>
-          <sub>Suite 2FA & Mapas QR</sub>
+          <strong>◀ Previous Page</strong><br/>
+          <sub>2FA Suite & QR Maps</sub>
         </a>
       </td>
       <td align="center" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
-          <strong>🏠 Índice</strong><br/>
-          <sub>Wiki Principal</sub>
+          <strong>🏠 Wiki Index</strong><br/>
+          <sub>Main Documentation</sub>
         </a>
       </td>
       <td align="right" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Streamer-Mode">
-          <strong>Siguiente ▶</strong><br/>
-          <sub>Modo Streamer</sub>
+          <strong>Next Page ▶</strong><br/>
+          <sub>Streamer Mode</sub>
         </a>
       </td>
     </tr>

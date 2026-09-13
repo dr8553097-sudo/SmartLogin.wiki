@@ -1,45 +1,46 @@
-# 📱 Suite de Autenticación de Dos Factores (2FA)
+# 📱 Two-Factor Authentication Suite (2FA)
 
-SmartLogin cuenta con la suite 2FA más avanzada del ecosistema de Minecraft, integrando 4 métodos independientes para proteger las cuentas del staff y de los jugadores.
-
----
-
-## 1. 🗺️ Google Authenticator & TOTP (Códigos QR en Mapas)
-
-Los jugadores no necesitan copiar textos largos ni tokens manuales:
-1. El jugador escribe: `/2fa setup`
-2. SmartLogin genera un **mapa interactivo en su mano** con el código QR renderizado en tiempo real.
-3. El jugador abre su app móvil (**Google Authenticator, Authy, Microsoft Authenticator o 1Password**) y escanea el mapa.
-4. El jugador confirma escribiendo: `/2fa verify <código_de_6_dígitos>`.
-5. Recibe sus **códigos de respaldo de emergencia** en el chat y la protección 2FA queda activa.
+SmartLogin features the most complete 2FA suite available in Minecraft, offering 4 independent authentication channels to secure staff and player accounts.
 
 ---
 
-## 2. 🤖 Bot de Discord (DMs & Aprobación en 1 Clic)
+## 1. 🗺️ Google Authenticator & TOTP (In-Game QR Maps)
 
-Vincula la cuenta de Minecraft con Discord para recibir solicitudes de inicio de sesión:
-1. En Minecraft: el jugador pone `/link` y recibe un código de 6 dígitos (ej: `482910`).
-2. En Discord: el jugador envía `/link 482910` o simplemente escribe `482910` en un mensaje privado (DM) al bot.
-3. El bot asigna automáticamente el rol verificado en tu servidor de Discord.
-4. Si alguien intenta entrar desde una nueva IP, el bot le manda un botón interactivo: **[Aprobar Acceso]** o **[Bloquear Intruso]**.
-
----
-
-## 3. ✈️ Bot de Telegram (Códigos OTP Instantáneos)
-
-Ideal para administradores y comunidades que prefieren Telegram:
-1. El jugador pone `/tlink` y recibe su enlace directo al bot de Telegram.
-2. Inicia el bot en Telegram y la cuenta queda vinculada.
-3. Cada vez que inicie sesión o requiera recuperar su clave (`/recover telegram`), recibe un código OTP instantáneo en su chat de Telegram.
+Players do not need to type long secret keys:
+1. The player runs: `/2fa setup`
+2. SmartLogin creates a **custom in-game map in their hand** with a live-rendered QR code.
+3. The player opens their authenticator app (**Google Authenticator, Authy, Microsoft Authenticator, or 1Password**) and scans the map.
+4. The player confirms by typing: `/2fa verify <6_digit_code>`.
+5. The player receives emergency backup recovery codes in chat and 2FA is activated.
 
 ---
 
-## 4. 📧 Correo Electrónico (SMTP)
+## 2. 🤖 Discord Bot (DMs & 1-Click Login Approval)
 
-Permite la verificación tradicional y recuperación de cuentas:
-1. El jugador vincula su correo con `/email add usuario@dominio.com`.
-2. Recibe un código de 6 dígitos en su bandeja de entrada.
-3. Confirma con `/email verify <code>`.
+Link Minecraft accounts with Discord:
+1. In Minecraft: The player runs `/link` and gets a 6-digit code (e.g. `482910`).
+2. In Discord: The player runs `/link 482910` or simply sends `482910` in a Direct Message (DM) to the bot.
+3. The bot automatically assigns the verified role in your Discord server.
+4. When logging in from a new IP, the bot sends an interactive direct message: **[Approve Login]** or **[Block Intruder]**.
+
+---
+
+## 3. ✈️ Telegram Bot (Instant OTP Verification)
+
+Ideal for staff and administrators:
+1. The player runs `/tlink` and receives a direct bot link.
+2. They start the Telegram bot and their account is linked.
+3. They receive instant OTP codes upon login or when recovering access with `/recover telegram`.
+
+---
+
+## 4. 📧 Email Authentication (SMTP OTP)
+
+Allows traditional email verification and password reset:
+1. The player adds their email with `/email add user@domain.com`.
+2. They receive a 6-digit verification code in their inbox.
+3. They verify with `/email verify <code>`.
+
 
 ---
 
@@ -48,19 +49,19 @@ Permite la verificación tradicional y recuperación de cuentas:
     <tr>
       <td align="left" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Cryptography-Argon2id">
-          <strong>◀ Anterior</strong><br/>
-          <sub>Criptografía Argon2id</sub>
+          <strong>◀ Previous Page</strong><br/>
+          <sub>Argon2id Cryptography</sub>
         </a>
       </td>
       <td align="center" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
-          <strong>🏠 Índice</strong><br/>
-          <sub>Wiki Principal</sub>
+          <strong>🏠 Wiki Index</strong><br/>
+          <sub>Main Documentation</sub>
         </a>
       </td>
       <td align="right" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Bedrock-and-Floodgate">
-          <strong>Siguiente ▶</strong><br/>
+          <strong>Next Page ▶</strong><br/>
           <sub>Bedrock & PinPad</sub>
         </a>
       </td>

@@ -1,33 +1,33 @@
-# ⚙️ Guía Completa de Configuración (YAML)
+# ⚙️ Configuration Reference (YAML)
 
-SmartLogin está diseñado bajo una arquitectura modular y limpia. Cada archivo YAML cuenta con documentación detallada en comentarios y encabezados artísticos en ASCII.
+SmartLogin features modular, beautifully documented YAML configuration files with ASCII section banners and clear descriptions for every setting.
 
 ---
 
-## 📄 Archivo Principal: `config.yml`
+## 📄 Main Configuration: `config.yml`
 
-### 1. General (`general`)
+### 1. General Settings (`general`)
 ```yaml
 general:
-  # Idioma por defecto (es, en, pt, fr, de, ru, zh)
-  default-language: "es"
+  # Default language for new players (en, es, pt, fr, de, ru, zh)
+  default-language: "en"
 
-  # Auto-detecta el idioma del cliente del jugador al entrar
+  # Automatically detect client language from the Minecraft client
   auto-detect-client-language: true
 
-  # Tiempo límite en segundos para autenticarse antes del kick
+  # Time in seconds before an unauthenticated player is kicked
   auth-timeout-seconds: 60
 
-  # Límite de cuentas registradas por dirección IP (0 = desactivado)
+  # Maximum accounts allowed per individual IP (0 = disabled)
   max-accounts-per-ip: 10
 
-  # Usuarios exentos del límite de IP
+  # Usernames exempt from the IP account limit
   ip-limit-bypass-users:
     - "Admin"
     - "Owner"
 ```
 
-### 2. Políticas de Contraseña & Anti-Fuerza Bruta (`password-policy`)
+### 2. Password Policies & Anti-Brute-Force (`password-policy`)
 ```yaml
 password-policy:
   min-length: 6
@@ -42,34 +42,34 @@ password-policy:
     - "minecraft"
 ```
 
-### 3. Modo Streamer & Creadores de Contenido (`streamer-protection`)
+### 3. Streamer Mode Shield (`streamer-protection`)
 ```yaml
 streamer-protection:
   enabled: true
-  mask-ips: true              # Ofusca IPs en menús (***.***.***.***)
-  mask-emails-and-ids: true   # Ofusca correos (u***@dominio.com) y Discord IDs
-  anti-chat-password-leak: true # Intercepta contraseñas enviadas al chat sin /login
+  mask-ips: true              # Obfuscates real IPs in GUIs (***.***.***.***)
+  mask-emails-and-ids: true   # Obfuscates emails (u***@domain.com) & Discord IDs
+  anti-chat-password-leak: true # Intercepts unslashed passwords sent to chat
   alert-on-intercepted-leak: true
   warn-on-2fa-qr-setup: true
 ```
 
 ---
 
-## 🔒 Archivo de Criptografía: `auth.yml`
+## 🔒 Authentication & Cryptography: `auth.yml`
 
 ```yaml
-# Algoritmo de Hashing Criptográfico
-# Opciones: "ARGON2ID" (Recomendado), "PBKDF2_SHA512", "BCRYPT", "SHA256"
+# Cryptographic Password Hashing Algorithm
+# Options: "ARGON2ID" (Recommended), "PBKDF2_SHA512", "BCRYPT", "SHA256"
 hashing:
   algorithm: "ARGON2ID"
   salt-bytes: 32
 
-# Reconexión Rápida SessionShield
+# Fast Reconnection SessionShield
 session-shield:
   enabled: true
   session-duration-minutes: 60
 
-# Detección Bedrock (Geyser & Floodgate)
+# Bedrock Edition Auto-Login (Geyser & Floodgate)
 bedrock:
   auto-login-enabled: true
   strict-floodgate-validation: true
@@ -78,11 +78,12 @@ bedrock:
     - "*"
     - "_"
 
-# Auto-Login Java Premium
+# Java Premium Mojang Auto-Login
 premium:
   auto-login-enabled: true
   strict-texture-signature-check: true
 ```
+
 
 ---
 
@@ -91,20 +92,20 @@ premium:
     <tr>
       <td align="left" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Installation">
-          <strong>◀ Anterior</strong><br/>
-          <sub>Instalación & Setup</sub>
+          <strong>◀ Previous Page</strong><br/>
+          <sub>Installation & Setup</sub>
         </a>
       </td>
       <td align="center" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki">
-          <strong>🏠 Índice</strong><br/>
-          <sub>Wiki Principal</sub>
+          <strong>🏠 Wiki Index</strong><br/>
+          <sub>Main Documentation</sub>
         </a>
       </td>
       <td align="right" style="border: none;">
         <a href="https://github.com/dr8553097-sudo/SmartLogin/wiki/Cryptography-Argon2id">
-          <strong>Siguiente ▶</strong><br/>
-          <sub>Criptografía Argon2id</sub>
+          <strong>Next Page ▶</strong><br/>
+          <sub>Argon2id Cryptography</sub>
         </a>
       </td>
     </tr>
