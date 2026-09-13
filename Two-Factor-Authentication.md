@@ -1,20 +1,42 @@
-﻿# Suite de Autenticación de Dos Factores (2FA)
+# 📱 Suite de Autenticación de Dos Factores (2FA)
 
-SmartLogin incluye 4 métodos 2FA simultáneos:
+SmartLogin cuenta con la suite 2FA más avanzada del ecosistema de Minecraft, integrando 4 métodos independientes para proteger las cuentas del staff y de los jugadores.
 
-### 1. Google Authenticator / TOTP
-- Comando: `/2fa setup`
-- El jugador recibe un mapa en mano con el código QR.
-- Escanea con Google Authenticator / Authy y confirma con `/2fa verify <code>`.
+---
 
-### 2. Bot de Discord
-- Comando: `/link`
-- El jugador recibe un código de 6 dígitos y se lo envía por mensaje directo al Bot de Discord.
+## 1. 🗺️ Google Authenticator & TOTP (Códigos QR en Mapas)
 
-### 3. Bot de Telegram
-- Comando: `/tlink`
-- Recibe notificaciones y códigos OTP de un solo uso por Telegram.
+Los jugadores no necesitan copiar textos largos ni tokens manuales:
+1. El jugador escribe: `/2fa setup`
+2. SmartLogin genera un **mapa interactivo en su mano** con el código QR renderizado en tiempo real.
+3. El jugador abre su app móvil (**Google Authenticator, Authy, Microsoft Authenticator o 1Password**) y escanea el mapa.
+4. El jugador confirma escribiendo: `/2fa verify <código_de_6_dígitos>`.
+5. Recibe sus **códigos de respaldo de emergencia** en el chat y la protección 2FA queda activa.
 
-### 4. Correo Electrónico (Email OTP)
-- Comando: `/email add <correo>`
-- Envía códigos de verificación vía servidor SMTP seguro.
+---
+
+## 2. 🤖 Bot de Discord (DMs & Aprobación en 1 Clic)
+
+Vincula la cuenta de Minecraft con Discord para recibir solicitudes de inicio de sesión:
+1. En Minecraft: el jugador pone `/link` y recibe un código de 6 dígitos (ej: `482910`).
+2. En Discord: el jugador envía `/link 482910` o simplemente escribe `482910` en un mensaje privado (DM) al bot.
+3. El bot asigna automáticamente el rol verificado en tu servidor de Discord.
+4. Si alguien intenta entrar desde una nueva IP, el bot le manda un botón interactivo: **[Aprobar Acceso]** o **[Bloquear Intruso]**.
+
+---
+
+## 3. ✈️ Bot de Telegram (Códigos OTP Instantáneos)
+
+Ideal para administradores y comunidades que prefieren Telegram:
+1. El jugador pone `/tlink` y recibe su enlace directo al bot de Telegram.
+2. Inicia el bot en Telegram y la cuenta queda vinculada.
+3. Cada vez que inicie sesión o requiera recuperar su clave (`/recover telegram`), recibe un código OTP instantáneo en su chat de Telegram.
+
+---
+
+## 4. 📧 Correo Electrónico (SMTP)
+
+Permite la verificación tradicional y recuperación de cuentas:
+1. El jugador vincula su correo con `/email add usuario@dominio.com`.
+2. Recibe un código de 6 dígitos en su bandeja de entrada.
+3. Confirma con `/email verify <code>`.
